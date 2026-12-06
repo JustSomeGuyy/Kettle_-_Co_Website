@@ -21,6 +21,7 @@ import { resolve } from "$app/paths";
                 shopping_cart
             </span>
 
+            <!-- This will show the item count when you press 'add to cart' on the products page -->
             <span id="cartCount">test</span>
         </div>
     </nav>
