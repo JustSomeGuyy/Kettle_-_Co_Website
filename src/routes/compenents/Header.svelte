@@ -11,15 +11,16 @@ import { resolve } from "$app/paths";
     <h1 class="text-3xl font-semibold">{data.store.name}</h1>
 
     <!-- Header navigation between pages -->
-    <nav class="flex flex-row gap-10">
+    <nav class="flex flex-row gap-10 text ">
         <a href={resolve('/')}>Home</a>
         <a href={resolve('/products')}>Products</a>
         <a href={resolve('/contact')}>Contact</a>
 
-        <div class="">
-            <button name="button">
-                <label for="button">Cart</label>
-            </button>
+        <div class="flex flex-row items-center">
+            <span class="material-symbols-outlined">
+                shopping_cart
+            </span>
+
             <span id="cartCount">test</span>
         </div>
     </nav>
