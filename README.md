@@ -10,6 +10,6 @@ This is just a personal project that I made to display on my portfolio, I can bu
 - SvelteKit
 - Typescript
 - Bun
-- Figma to design
+- Designed in Figma
 - VS Code
 - Zsh

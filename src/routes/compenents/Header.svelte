@@ -1,0 +1,27 @@
+<script>
+
+import data from "../../lib/data/products.json";
+import { resolve } from "$app/paths";
+
+</script>
+
+<header class="flex flex-row max-w-360 items-center justify-between h-20 px-8">
+
+    <!-- Store name -->
+    <h1 class="text-3xl font-semibold">{data.store.name}</h1>
+
+    <!-- Header navigation between pages -->
+    <nav class="flex flex-row gap-10">
+        <a href={resolve('/')}>Home</a>
+        <a href={resolve('/products')}>Products</a>
+        <a href={resolve('/contact')}>Contact</a>
+
+        <div class="">
+            <button name="button">
+                <label for="button">Cart</label>
+            </button>
+            <span id="cartCount">test</span>
+        </div>
+    </nav>
+
+</header>
