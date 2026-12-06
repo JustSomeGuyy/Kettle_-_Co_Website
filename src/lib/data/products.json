@@ -1,0 +1,119 @@
+{
+  "store": {
+    "name": "Kettle & Co.",
+    "tagline": "Everything for a good cup and a good kitchen.",
+    "currency": "CAD"
+  },
+  "products": [
+    {
+      "id": 1,
+      "slug": "gooseneck-kettle",
+      "name": "Gooseneck Kettle",
+      "category": "Tea & Coffee",
+      "description": "1 L stainless steel gooseneck kettle with a precision spout and a heat-resistant handle. Works on gas, electric, and induction stovetops.",
+      "price": 69.00,
+      "options": { "finish": ["matte black", "brushed steel", "cream"] },
+      "image": "/images/gooseneck-kettle.jpg",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "slug": "ceramic-teapot",
+      "name": "Ceramic Teapot",
+      "category": "Tea & Coffee",
+      "description": "800 ml stoneware teapot with a removable stainless steel infuser and a drip-free spout.",
+      "price": 54.00,
+      "options": { "color": ["speckled white", "slate", "sage"] },
+      "image": "/images/ceramic-teapot.jpg",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "slug": "french-press",
+      "name": "Glass French Press",
+      "category": "Tea & Coffee",
+      "description": "Borosilicate glass carafe with a stainless steel frame and a fine mesh filter.",
+      "price": 42.00,
+      "options": { "size": ["350 ml", "600 ml", "1 L"] },
+      "image": "/images/french-press.jpg",
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "slug": "stoneware-mug-set",
+      "name": "Stoneware Mug Set",
+      "category": "Ceramics",
+      "description": "Set of four 12 oz mugs in a reactive glaze. Each one varies slightly in color. Dishwasher and microwave safe.",
+      "price": 48.00,
+      "options": { "color": ["oat", "charcoal", "moss"] },
+      "image": "/images/mug-set.jpg",
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "slug": "cast-iron-skillet",
+      "name": "Cast Iron Skillet",
+      "category": "Cookware",
+      "description": "Pre-seasoned cast iron skillet with a helper handle and dual pour spouts. Suitable for the stovetop, oven, and campfire.",
+      "price": 59.00,
+      "options": { "size": ["8 in", "10 in", "12 in"] },
+      "image": "/images/cast-iron-skillet.jpg",
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "slug": "enamel-dutch-oven",
+      "name": "Enamel Dutch Oven",
+      "category": "Cookware",
+      "description": "5.5 qt enameled cast iron Dutch oven with a tight-fitting lid, ideal for braises, soups, and bread.",
+      "price": 149.00,
+      "options": { "color": ["cream", "sage", "navy"] },
+      "image": "/images/dutch-oven.jpg",
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "slug": "olive-wood-spoon-set",
+      "name": "Olive Wood Spoon Set",
+      "category": "Utensils",
+      "description": "Set of three hand-finished olive wood spoons: a stirring spoon, a slotted spoon, and a spatula.",
+      "price": 34.00,
+      "options": {},
+      "image": "/images/wood-spoons.jpg",
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "slug": "linen-tea-towel-set",
+      "name": "Linen Tea Towel Set",
+      "category": "Linens",
+      "description": "Set of two stonewashed linen tea towels, absorbent and quick to dry.",
+      "price": 26.00,
+      "options": { "color": ["white", "clay", "olive", "indigo"] },
+      "image": "/images/tea-towels.jpg",
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "slug": "canvas-apron",
+      "name": "Canvas Kitchen Apron",
+      "category": "Linens",
+      "description": "Heavyweight cotton canvas apron with adjustable neck strap, cross-back option, and two front pockets.",
+      "price": 44.00,
+      "options": { "color": ["natural", "charcoal", "rust"] },
+      "image": "/images/canvas-apron.jpg",
+      "inStock": true
+    },
+    {
+      "id": 10,
+      "slug": "bamboo-cutting-board",
+      "name": "Bamboo Cutting Board",
+      "category": "Utensils",
+      "description": "Thick end-grain bamboo board with a juice groove and a built-in handle.",
+      "price": 38.00,
+      "options": { "size": ["small", "medium", "large"] },
+      "image": "/images/cutting-board.jpg",
+      "inStock": true
+    }
+  ]
+}
