@@ -5,7 +5,7 @@ import { resolve } from "$app/paths";
 
 </script>
 
-<header class="flex flex-row max-w-360 items-center justify-between h-20 px-8">
+<header class="flex flex-row max-w-360 items-center justify-between h-24 px-8 border-b border-[#2b211b1c]">
 
     <!-- Store name -->
     <h1 class="text-3xl font-semibold">{data.store.name}</h1>
